@@ -66,3 +66,6 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# NuGet packages (restored automatically from packages.config)
+packages/
